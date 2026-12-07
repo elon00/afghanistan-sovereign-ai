@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-import hashlib, pathlib, sys
+import hashlib
+import pathlib
+import sys
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def test_reality():
