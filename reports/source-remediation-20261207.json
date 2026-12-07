@@ -1,15 +1,11 @@
 {
-  "status": "PYTHON_SOURCE_PATCH_VALIDATED",
   "production_ready": false,
-  "parent_commit": "bef2a9bf8a415e21c9a3fd0acfaf4292c5e1407a",
-  "proposed_patch_sha256": "73ddbe13a4662d0bc50e7142928ce4a790c6b3348adf7de065ed94d49e158061",
-  "scope": [
-    "full Python pytest suite",
-    "ruff including I/UP/EXE",
-    "pip dependency consistency"
-  ],
-  "validation_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47763834929",
-  "job_id": 146444382830,
+  "validation_version": 3,
+  "audited_parent": "bef2a9bf8a415e21c9a3fd0acfaf4292c5e1407a",
+  "applied_parent": "b70bf8f64a80633e2ac2c00570fb2c88017a4829",
+  "validation_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47767735691",
+  "job_id": 146456753819,
+  "patch_sha256": "00517057a54f079ec0a4ff42a119fafbfbb95e77d4e08559d2f391c012e00554",
   "tests": {
     "command": [
       "/home/runner/work/_temp/qmoosa-validation-envs/3760d9f77d38628bd1d56a705ef0a06e3f12a1556be021cc6d4b13c06574ffd0/bin/python",
@@ -19,9 +15,9 @@
       "--import-mode=importlib"
     ],
     "returncode": 0,
-    "elapsed_seconds": 0.46,
-    "output_sha256": "a69d2990726df276b5a4cfaeacac7f9093820d18ffed4eb92ce996c1b18f0c44",
-    "tail": "................                                                         [100%]\n16 passed in 0.06s\n"
+    "elapsed_seconds": 0.387,
+    "output_sha256": "590dbc4f5c123295cd127dfad099b8f0f74b5daff9de9099967616ab6655a2b8",
+    "tail": "................                                                         [100%]\n16 passed in 0.05s\n"
   },
   "lint": {
     "command": [
@@ -36,12 +32,27 @@
       "py311"
     ],
     "returncode": 0,
-    "elapsed_seconds": 0.027,
+    "elapsed_seconds": 0.021,
     "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
     "tail": "All checks passed!\n"
   },
   "crypto_version": "51.0.1",
   "entries": [
+    {
+      "path": ".github/workflows/codeql-reality-check.yml",
+      "mode": "100644",
+      "sha": "09fa75992c9d9445a7578f122e50d6f48bf6a121"
+    },
+    {
+      "path": ".github/workflows/dapp-ci.yml",
+      "mode": "100644",
+      "sha": "fa4aca420333d518b7e269d379f974ff4cdcc265"
+    },
+    {
+      "path": ".github/workflows/global-readiness.yml",
+      "mode": "100644",
+      "sha": "e4a31a80f74f5c020ccc859ab84a1d28d97071c3"
+    },
     {
       "path": ".github/workflows/testnet-mainnet-deploy.yml",
       "mode": "100644",
@@ -50,7 +61,17 @@
     {
       "path": "SECURITY_READINESS.json",
       "mode": "100644",
-      "sha": "ef13c145b77a2716cb6e92bd45e898e60d022748"
+      "sha": "bcd9f3d4abd47eaa079473566f4e7b9a5a378aab"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "sha": "9a5647e9684e20bcfe55309234a0b6adcc86bd71"
+    },
+    {
+      "path": "pytest.ini",
+      "mode": "100644",
+      "sha": "d5a7e9503eeb1ea9872a8d71e2f4673c6dcd93c8"
     },
     {
       "path": "requirements.txt",
